@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lume — Clínica dentária · Lisboa | Demo</title>
+<meta name="description" content="Na Lume, começamos por ouvir. Conheça a nossa equipa e escolha a consulta que procura. Projeto demonstrativo.">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header id="top"><strong>lume</strong>
+<nav><a href="#info">Consultas</a><a href="#hours">Horários</a><button data-book>Marcar consulta<span aria-hidden="true"> ↗</span></button></nav></header>
+<main>
+<div class="hero">
+<img src="hero.png" alt="Dentista numa sala iluminada" fetchpriority="high">
+<div><small>Clínica dentária · Lisboa</small>
+<h1>O seu sorriso,<br><em>ao seu ritmo.</em></h1>
+<p>Na Lume, começamos por ouvir. Conheça a nossa equipa e escolha a consulta que procura.</p>
+<button data-book>Marcar consulta<span aria-hidden="true"> ↗</span></button></div></div>
+<section id="info">
+<h2>Consultas</h2>
+<div class="row"><div><h3>Primeira visita</h3>Conversa inicial e avaliação individual</div><b>45 min</b></div>
+<div class="row"><div><h3>Higiene oral</h3>Consulta de higiene e rotina diária</div><b>40 min</b></div>
+<div class="row"><div><h3>Ortodontia</h3>Avaliação e esclarecimento de dúvidas</div><b>50 min</b></div>
+</section>
+<section id="hours">
+<h2>Horários</h2>
+<p>Segunda a sexta · 9h às 18h</p>
+<details><summary>Como funciona a marcação?</summary><p>Escolha o serviço, a data e uma das horas de exemplo. Esta demonstração não cria reservas reais.</p></details>
+<button data-book>Marcar consulta<span aria-hidden="true"> ↗</span></button></section>
+</main>
+<footer>© lume · Projeto fictício de portfólio <a href="#top">Voltar ao topo ↑</a></footer>
+<dialog aria-labelledby="title">
+<button class="close" aria-label="Fechar">×</button>
+<h2 id="title">Marcar consulta</h2>
+<p>Simulação · Segunda a sexta · 9h às 18h</p>
+<form data-closed="06">
+<label>Serviço<select name="kind"><option>Primeira visita</option><option>Higiene oral</option><option>Ortodontia</option></select></label>
+<label>Data<input name="day" type="date" required></label>
+<label>Hora<select name="hour"><option>10:00</option><option>14:30</option><option>16:00</option></select></label>
+<button>Simular marcação</button>
+</form>
+<output aria-live="polite"></output>
+</dialog>
+</body></html>
